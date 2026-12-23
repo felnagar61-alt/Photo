@@ -91,7 +91,7 @@ h2{color:#d95791;text-align:center;margin:0 0 18px;font-size:25px}
       <div class="photo" style="--r:-1deg"><img src="IMG_0530.jpeg" alt="صورة 9"></div>
       <div class="photo" style="--r:2deg"><img src="IMG_2617.jpeg" alt="صورة 10"></div>
       <div class="photo" style="--r:-2deg"><img src="IMG_6753.jpeg" alt="صورة 11"></div>
-     <div class="photo" style="--r:1deg"><img src="IMG_2816.jpeg" alt="صورة 12"></div>
+      <div class="photo" style="--r:1deg"><img src="IMG_2816.jpeg" alt="صورة 12"></div>
     </div>
   </section>
   <div class="footer">Made with lots of love, just for you, Farah ♡<br>🎀 Happy Birthday 🎀</div>
@@ -101,10 +101,3 @@ const cake=document.getElementById('cake');
 function blow(){cake.classList.add('off');document.getElementById('cakeHint').textContent='كل سنة وإنتي طيبة يا فروحة! أمنياتك كلها تتحقق ❤️';document.getElementById('wishBtn').textContent='عيد ميلاد سعيد يا فرح 🎀';hearts();}
 cake.addEventListener('click',blow);cake.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();blow();}});
 document.getElementById('wishBtn').addEventListener('click',blow);
-function openLetter(){document.getElementById('message').classList.add('show');document.getElementById('envelope').style.transform='translateY(-5px)';hearts();}
-document.getElementById('envelope').addEventListener('click',openLetter);
-document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
-function hearts(){for(let i=0;i<14;i++){let el=document.createElement('div');el.className='float';el.textContent=['💗','💕','✨','🌸'][Math.floor(Math.random()*4)];el.style.left=Math.random()*95+'vw';el.style.bottom='-25px';el.style.fontSize=(16+Math.random()*18)+'px';document.body.appendChild(el);setTimeout(()=>el.remove(),5200);}}
-</script>
-</body>
-</html>
